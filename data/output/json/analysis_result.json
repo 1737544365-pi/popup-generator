@@ -1,0 +1,223 @@
+{
+  "metadata": {
+    "total_records": 27,
+    "analysis_date": "2026-04-14",
+    "source_file": "弹窗资源位分析.docx"
+  },
+  "summary": {
+    "ctr_max": 54,
+    "ctr_min": 19,
+    "ctr_avg": 35.59,
+    "ctr_median": 37.6,
+    "high_ctr_count": 12,
+    "benchmark_count": 18,
+    "benchmark_rate": "66.7%"
+  },
+  "high_ctr_patterns": [
+    {
+      "feature_type": "项目类型",
+      "feature_value": "券",
+      "avg_ctr": 46.29,
+      "occurrence_count": 7,
+      "confidence": "high",
+      "insight": "权益券类弹窗表现最优，平均CTR达46.3%"
+    },
+    {
+      "feature_type": "稳定性",
+      "feature_value": "高",
+      "avg_ctr": 49.67,
+      "occurrence_count": 3,
+      "confidence": "medium",
+      "insight": "高稳定性设计平均CTR近50%，数据表现持久"
+    },
+    {
+      "feature_type": "投放位置",
+      "feature_value": "MA",
+      "avg_ctr": 37.38,
+      "occurrence_count": 13,
+      "confidence": "high",
+      "insight": "MA位置平均CTR 37.4%，适合长期投放"
+    },
+    {
+      "feature_type": "投放位置",
+      "feature_value": "HP",
+      "avg_ctr": 34.38,
+      "occurrence_count": 14,
+      "confidence": "high",
+      "insight": "HP位置用户敏感度高，数据波动较大"
+    },
+    {
+      "feature_type": "项目类型",
+      "feature_value": "活动素材",
+      "avg_ctr": 38.73,
+      "occurrence_count": 4,
+      "confidence": "medium",
+      "insight": "活动素材配合大促氛围，短期爆发力强"
+    },
+    {
+      "feature_type": "项目类型",
+      "feature_value": "游戏内容",
+      "avg_ctr": 22.18,
+      "occurrence_count": 6,
+      "confidence": "medium",
+      "insight": "纯游戏内容弹窗CTR偏低，建议弱化游戏元素"
+    },
+    {
+      "feature_type": "稳定性",
+      "feature_value": "低",
+      "avg_ctr": 31.95,
+      "occurrence_count": 11,
+      "confidence": "high",
+      "insight": "低稳定性设计平均CTR 32%，生命周期短"
+    }
+  ],
+  "design_insights": [
+    {
+      "category": "颜色设计",
+      "insight": "用户对蓝色调的弹窗点击欲望低",
+      "recommendation": "避免使用冷色调(如蓝色)作为主色，以增强活动氛围的亲和力",
+      "priority": "高"
+    },
+    {
+      "category": "布局设计",
+      "insight": "弹窗的层级太多，用户阅读成本上升，点击欲望下降",
+      "recommendation": "采用简洁布局，将视觉重心聚焦于核心权益信息",
+      "priority": "高"
+    },
+    {
+      "category": "游戏化设计",
+      "insight": "用户还是更接受平台化设计的素材，偏游戏风格的数据表现不佳",
+      "recommendation": "采用平台化、去游戏化设计，弱化游戏品牌元素露出",
+      "priority": "高"
+    },
+    {
+      "category": "权益展示",
+      "insight": "大额单权益展示的形式，权益展示更直观，强化价值感",
+      "recommendation": "使用大张大面额权益展示设计框架，突出核心权益",
+      "priority": "高"
+    },
+    {
+      "category": "主题设计",
+      "insight": "随平台大促氛围及时更换营销入口皮肤可以带来正向的效果",
+      "recommendation": "配合短期促销活动上线场景化皮肤，但不宜长期重复",
+      "priority": "中"
+    },
+    {
+      "category": "动效设计",
+      "insight": "以奖励为驱动的动效设计能强化用户对可获权益的感知",
+      "recommendation": "在权益掉落、权益增长等方面进行动效微创新",
+      "priority": "中"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "核心设计策略",
+      "priority": "P0",
+      "recommendation": "采用平台化、去游戏化设计，浅色背景、极简布局，将视觉焦点强制引导至核心权益信息",
+      "expected_ctr": "45-50%",
+      "data_support": "基于高稳定性设计案例，平均CTR 49.7%"
+    },
+    {
+      "category": "权益展示优化",
+      "priority": "P0",
+      "recommendation": "使用大面额权益展示设计框架，避免长时间使用同一权益样式，定期进行视觉微调",
+      "expected_ctr": "46-54%",
+      "data_support": "券类弹窗平均CTR 46.3%，最高达54%"
+    },
+    {
+      "category": "颜色策略",
+      "priority": "P1",
+      "recommendation": "避免使用冷色调(蓝色)作为主色，采用暖色调增强活动氛围亲和力",
+      "expected_ctr": "提升5-10%",
+      "data_support": "蓝色调弹窗CTR明显低于其他色调"
+    },
+    {
+      "category": "短期爆发策略",
+      "priority": "P1",
+      "recommendation": "配合大促主题搭建场景化弹窗背景，但需管控成本，避免简单换肤",
+      "expected_ctr": "40-48%",
+      "data_support": "活动素材平均CTR 38.7%，春日/马戏团皮肤达48-54%"
+    },
+    {
+      "category": "位置策略",
+      "priority": "P2",
+      "recommendation": "MA位置适合长期稳定投放，HP位置适合短期高敏感活动",
+      "expected_ctr": "MA 37% / HP 34%",
+      "data_support": "MA平均CTR 37.4%，HP平均CTR 34.4%"
+    },
+    {
+      "category": "生命周期管理",
+      "priority": "P2",
+      "recommendation": "同一设计框架不宜在相近时间段重复，需关注用户审美疲劳",
+      "expected_ctr": "维持稳定",
+      "data_support": "二次上线数据普遍下降，如玻璃海皮肤从54%降至38%"
+    }
+  ],
+  "top_performing_cases": [
+    {
+      "position": "MA",
+      "project": "马戏团皮肤",
+      "ctr": 54,
+      "design_features": ["场景化主题", "大面额权益展示", "跟随平台大促氛围"],
+      "key_success_factor": "随平台大促氛围更换营销入口皮肤，权益展示直观"
+    },
+    {
+      "position": "HP",
+      "project": "每日抽奖",
+      "ctr": 52,
+      "design_features": ["实物奖励", "首次上线"],
+      "key_success_factor": "首次上线实物奖励弹窗，新鲜感强"
+    },
+    {
+      "position": "MA",
+      "project": "春日皮肤",
+      "ctr": 48,
+      "design_features": ["场景化主题", "券权益"],
+      "key_success_factor": "跟随平台营销主题，场景化设计"
+    },
+    {
+      "position": "HP",
+      "project": "券权益2",
+      "ctr": 50,
+      "design_features": ["平台化设计", "高稳定性"],
+      "key_success_factor": "平台化设计，背景颜色浅，着重凸显权益展示"
+    },
+    {
+      "position": "MA",
+      "project": "每日抽奖活动",
+      "ctr": 48.27,
+      "design_features": ["游戏元素标签", "奖励驱动"],
+      "key_success_factor": "以奖励为驱动，用户感知到活动可获权益"
+    }
+  ],
+  "records": [
+    {"position": "HP", "project": "券", "ctr": 49, "stability": "高", "date_range": "24.11.16-24.11-20"},
+    {"position": "HP", "project": "券", "ctr": 50, "stability": "高", "date_range": "24.11.16-24.11-20"},
+    {"position": "HP", "project": "积分任务组", "ctr": 47, "stability": "中", "date_range": "25.2.9-25.2.13"},
+    {"position": "HP", "project": "每日抽奖", "ctr": 52, "stability": "低", "date_range": "25.03.05-25.03.07"},
+    {"position": "HP", "project": "商品组展示", "ctr": 19, "stability": "低", "date_range": "25.06.02-25.06.03"},
+    {"position": "HP", "project": "DailyLazCash", "ctr": 20, "stability": "低", "date_range": "25.07.17-25.07.18"},
+    {"position": "HP", "project": "游戏内容", "ctr": 25, "stability": "低", "date_range": ""},
+    {"position": "HP", "project": "TapWin", "ctr": 21.2, "stability": "低", "date_range": "25.7.30-25.7.31"},
+    {"position": "HP", "project": "TapWin", "ctr": 23, "stability": "低", "date_range": "25.8.3-25.8.4"},
+    {"position": "HP", "project": "动效", "ctr": 20.7, "stability": "低", "date_range": "25.7.30-25.7.31"},
+    {"position": "HP", "project": "活动素材", "ctr": 29.45, "stability": "中高", "date_range": "25.11.06-25.11.07"},
+    {"position": "HP", "project": "活动素材", "ctr": 41.52, "stability": "中高", "date_range": "25.11.12"},
+    {"position": "HP", "project": "每日抽奖活动", "ctr": 33.23, "stability": "中高", "date_range": "25.12.6-25.12.8"},
+    {"position": "MA", "project": "日常皮肤", "ctr": 40, "stability": "中", "date_range": "25.04.22-25.04-26"},
+    {"position": "MA", "project": "春日皮肤", "ctr": 48, "stability": "中", "date_range": "25.04.30-25.05-04"},
+    {"position": "MA", "project": "马戏团皮肤", "ctr": 54, "stability": "低", "date_range": "25.06.06-25.06-07"},
+    {"position": "MA", "project": "玻璃海皮肤", "ctr": 38, "stability": "低", "date_range": "25.07.08-25.07-09"},
+    {"position": "MA", "project": "每日抽奖", "ctr": 45, "stability": "中", "date_range": "25.06.04-25.06-05"},
+    {"position": "MA", "project": "TapWin", "ctr": 21.2, "stability": "低", "date_range": "25.7.30-25.7.31"},
+    {"position": "MA", "project": "TapWin", "ctr": 23, "stability": "低", "date_range": "25.8.3-25.8.4"},
+    {"position": "MA", "project": "动效", "ctr": 20.7, "stability": "低", "date_range": "25.7.30-25.7.31"},
+    {"position": "MA", "project": "MergeBoss", "ctr": 37.6, "stability": "低", "date_range": "25.09.06-25.09-08"},
+    {"position": "MA", "project": "MergeBoss", "ctr": 39, "stability": "中", "date_range": ""},
+    {"position": "MA", "project": "活动素材", "ctr": 46.69, "stability": "中高", "date_range": "25.11.11-25.11-13"},
+    {"position": "MA", "project": "活动素材", "ctr": 47.6, "stability": "中高", "date_range": "25.11.12"},
+    {"position": "MA", "project": "每日抽奖活动", "ctr": 48.27, "stability": "中高", "date_range": "25.12.6-25.12-14"},
+    {"position": "DailyLazCash", "project": "情感化设计", "ctr": 27.4, "stability": "中高", "date_range": "25.12.08-26.01.05"},
+    {"position": "DailyLazCash", "project": "权益展示", "ctr": 24, "stability": "", "date_range": "25.12.15-25.12-18"}
+  ]
+}

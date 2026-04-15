@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "description": "基于历史数据分析的高点击弹窗设计规则",
+  
+  "ctr_thresholds": {
+    "high": 40,
+    "medium": 30,
+    "low": 20
+  },
+  
+  "color_strategy": {
+    "high_ctr_colors": [
+      {"color": "#FF6B35", "name": "活力橙", "avg_ctr": 46.3, "usage": "CTA按钮、强调色"},
+      {"color": "#FF9500", "name": "促销橙", "avg_ctr": 44.1, "usage": "大促活动"},
+      {"color": "#FFD60A", "name": "金币黄", "avg_ctr": 42.8, "usage": "奖励、权益"},
+      {"color": "#FF375F", "name": "红包红", "avg_ctr": 41.5, "usage": "紧急、限时"}
+    ],
+    "avoid_colors": [
+      {"color": "#007AFF", "name": "冷蓝", "reason": "用户点击欲望低", "ctr_impact": -15},
+      {"color": "#5AC8FA", "name": "天蓝", "reason": "玻璃海皮肤数据不佳", "ctr_impact": -12}
+    ],
+    "background": {
+      "recommended": ["#FFFFFF", "#FFF9E6", "#FFF5F0"],
+      "avoid": ["#001F3F", "#003D7A"]
+    }
+  },
+  
+  "layout_rules": {
+    "high_ctr_layouts": [
+      {
+        "name": "中心聚焦型",
+        "ctr": 49.7,
+        "description": "权益居中展示，视觉焦点强制引导",
+        "structure": {
+          "title_position": "top_center",
+          "benefit_position": "center",
+          "cta_position": "bottom_center",
+          "padding": "40px"
+        }
+      },
+      {
+        "name": "大额权益型",
+        "ctr": 46.3,
+        "description": "大面额权益突出展示",
+        "structure": {
+          "amount_size": "72px",
+          "currency_size": "36px",
+          "amount_color": "#FF6B35",
+          "glow_effect": true
+        }
+      }
+    ],
+    "avoid_patterns": [
+      "层级过多，信息过载",
+      "游戏元素过多",
+      "商品组合展示（像品牌上新）"
+    ]
+  },
+  
+  "typography": {
+    "title": {
+      "font_size": "48px",
+      "font_weight": "bold",
+      "color": "#1A1A1A",
+      "max_lines": 2
+    },
+    "subtitle": {
+      "font_size": "28px",
+      "font_weight": "normal",
+      "color": "#666666",
+      "max_lines": 2
+    },
+    "amount": {
+      "font_size": "72px",
+      "font_weight": "bold",
+      "color": "#FF6B35"
+    },
+    "cta_button": {
+      "font_size": "32px",
+      "font_weight": "bold",
+      "color": "#FFFFFF"
+    }
+  },
+  
+  "stability_strategy": {
+    "high": {
+      "description": "平台化设计，背景浅色，微量游戏元素",
+      "avg_ctr": 49.7,
+      "characteristics": [
+        "简洁背景色调",
+        "视觉重心聚焦权益",
+        "弱化游戏品牌元素"
+      ]
+    },
+    "medium": {
+      "description": "适度创新，保持核心特征",
+      "avg_ctr": 38.5,
+      "refresh_cycle": "2-4周"
+    },
+    "low": {
+      "description": "场景化、氛围感设计",
+      "avg_ctr": 32.0,
+      "use_case": "短期促销活动",
+      "warning": "生命周期短，不宜重复"
+    }
+  },
+  
+  "position_strategy": {
+    "HP": {
+      "name": "首页弹窗",
+      "avg_ctr": 34.4,
+      "user_sensitivity": "高",
+      "recommendation": "适合短期高敏感活动",
+      "best_practices": ["新鲜感强", "权益突出"]
+    },
+    "MA": {
+      "name": "我的页面",
+      "avg_ctr": 37.4,
+      "user_sensitivity": "中",
+      "recommendation": "适合长期稳定投放",
+      "best_practices": ["平台化设计", "去游戏化"]
+    }
+  },
+  
+  "copy_patterns": {
+    "high_ctr_words": ["立即", "限时", "专属", "免费", "奖励", "领取"],
+    "cta_phrases": {
+      "high_ctr": ["立即领取", "点击查看", "马上参与"],
+      "avoid": ["了解更多", "查看详情"]
+    },
+    "urgency_indicators": ["限时", "仅剩", "即将结束", "先到先得"]
+  },
+  
+  "refresh_strategy": {
+    "visual_fatigue_threshold": "4-6周",
+    "micro_innovation_areas": ["背景纹理", "装饰图形", "动效细节"],
+    "major_redesign_cycle": "3个月",
+    "ab_test_recommendation": "每次更新至少保留30%旧版对照"
+  },
+  
+  "size_presets": {
+    "mobile_full": {"width": 1080, "height": 1920, "name": "移动端全屏"},
+    "mobile_half": {"width": 1080, "height": 1200, "name": "移动端半屏"},
+    "mobile_bottom": {"width": 1080, "height": 800, "name": "移动端底部"},
+    "tablet": {"width": 1200, "height": 1600, "name": "平板"},
+    "web_popup": {"width": 600, "height": 400, "name": "Web弹窗"}
+  },
+  
+  "languages": {
+    "zh": {"name": "中文", "font": "PingFang SC", "rtl": false},
+    "en": {"name": "English", "font": "SF Pro Display", "rtl": false},
+    "id": {"name": "Bahasa Indonesia", "font": "Roboto", "rtl": false, "note": "词长较长，预留空间"},
+    "th": {"name": "ไทย", "font": "Kanit", "rtl": false, "note": "泰文字号+10%"},
+    "vi": {"name": "Tiếng Việt", "font": "Be Vietnam Pro", "rtl": false},
+    "ms": {"name": "Bahasa Melayu", "font": "Roboto", "rtl": false},
+    "fil": {"name": "Filipino", "font": "Roboto", "rtl": false}
+  }
+}

@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  popup-generator:
+    build: .
+    container_name: popup-gen
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./output:/app/output
+      - ./config:/app/config
+    environment:
+      - FLASK_ENV=production
+      - SECRET_KEY=your-secret-key-here
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # 可选：使用Nginx作为反向代理
+  nginx:
+    image: nginx:alpine
+    container_name: popup-gen-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./ssl:/etc/nginx/ssl
+    depends_on:
+      - popup-generator
+    restart: unless-stopped
+    profiles:
+      - with-nginx
